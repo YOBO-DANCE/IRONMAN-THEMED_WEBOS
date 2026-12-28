@@ -2,7 +2,7 @@
 
 ## An Web based OS with the tech of *Stark* and Power of *IRON*
 
-<img src="README_ASSETS/Screenshot 2026-10-15 163357.png" alt="Hero Picture"/>
+<img src="README_ASSETS/Screenshot 2026-10-27 235420.png" alt="Hero Picture"/>
 
 # Live Demo
 
